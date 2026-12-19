@@ -1,0 +1,134 @@
+body {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("bg-cyberpunk.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #222831;
+    color: #EEEEEE;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.hide {
+    display: none;
+}
+.correct {
+    background-color: #4CAF50;
+    border: 2px solid #2E7D32;
+    color: white;
+}
+.wrong {
+    background-color: #F44336;
+    border: 2px solid #B71C1C;
+    color: white;
+}
+#quiz-screen {
+    text-align: center;
+    padding: 20px;
+}
+.card {
+    background-color: #393E46;
+    color: #EEEEEE;
+    border-radius: 12px;
+    padding: 20px;
+}
+button {
+    background-color: #00ADB5;
+    color: #EEEEEE;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 10px;
+}
+button:hover {
+    background-color: #00969D;
+    transform: scale(1.05);
+}
+button:active {
+    background-color: #007A80;
+    transform: scale(0.98);
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: bold;
+}
+#playerName {
+    width: 280px;
+    padding: 12px 15px;
+
+    background-color: #393E46;
+    color: #EEEEEE;
+
+    border: 2px solid #00ADB5;
+    border-radius: 10px;
+
+    font-size: 16px;
+    outline: none;
+
+    transition: 0.3s;
+}
+#playerName:focus {
+    border-color: #4DD8E3;
+    box-shadow: 0 0 12px rgba(0, 173, 181, 0.7);
+}
+#playerName::placeholder {
+    color: #AAAAAA;
+}
+#question-progress {
+    color: #00ADB5;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.warning {
+    color: red;
+    animation: pulse 0.7s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+.warning {
+    color: red;
+    animation: pulse 0.7s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+
+
+
+
